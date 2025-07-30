@@ -127,4 +127,4 @@ lsof -ti:5005 | xargs kill -9
 
 ---
 
-**Next Steps**: [Environment Configuration](Environment-Configuration.md) | [API Documentation](API-Documentation.md)
+**Next Steps**: [Environment Configuration](Environment-Configuration) | [API Documentation](API-Documentation)
