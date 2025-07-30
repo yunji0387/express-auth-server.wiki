@@ -609,4 +609,4 @@ docker exec -it express-auth curl http://localhost:5005/health
 
 ---
 
-**Next Steps**: [Deployment Guide](Deployment-Guide.md) | [Monitoring and Logging](Monitoring-and-Logging.md)
+**Next Steps**: [Deployment Guide](Deployment-Guide) | [Monitoring and Logging](Monitoring-and-Logging)
