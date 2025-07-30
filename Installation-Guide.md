@@ -1,5 +1,3 @@
-# Installation Guide
-
 This guide will walk you through setting up the Express Authentication Server on your local development environment.
 
 ## 📋 Prerequisites
