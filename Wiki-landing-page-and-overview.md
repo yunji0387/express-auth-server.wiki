@@ -5,7 +5,7 @@ Welcome to the Express Authentication Server documentation! This comprehensive g
 ## 🚀 Quick Navigation
 
 ### Getting Started
-- **[Installation Guide](Installation-Guide.md)** - Step-by-step setup instructions
+- **[Installation Guide](Complete-setup-instructions)** - Step-by-step setup instructions
 - **[Environment Configuration](Environment-Configuration.md)** - Required environment variables
 - **[Docker Setup](Docker-Setup.md)** - Containerized deployment
 
