@@ -5,24 +5,24 @@ Welcome to the Express Authentication Server documentation! This comprehensive g
 ## 🚀 Quick Navigation
 
 ### Getting Started
-- **[Installation Guide](Installation-Guide.md)** - Step-by-step setup instructions
-- **[Environment Configuration](Environment-Configuration.md)** - Required environment variables
-- **[Docker Setup](Docker-Setup.md)** - Containerized deployment
+- **[Installation Guide](Installation Guide)** - Step-by-step setup instructions
+- **[Environment Configuration](Environment Configuration)** - Required environment variables
+- **[Docker Setup](Docker Setup)** - Containerized deployment
 
 ### Development
-- **[API Documentation](API-Documentation.md)** - Complete endpoint reference
-- **[Project Architecture](Project-Architecture.md)** - Code structure and design patterns
-- **[Testing Guide](Testing-Guide.md)** - Running and writing tests
+- **[API Documentation](API Documentation)** - Complete endpoint reference
+- **[Project Architecture](Project Architecture)** - Code structure and design patterns
+- **[Testing Guide](Testing Guide)** - Running and writing tests
 
 ### Advanced Topics
-- **[Security Features](Security-Features.md)** - Authentication and authorization details
-- **[OAuth Integration](OAuth-Integration.md)** - Google OAuth setup and configuration
-- **[Email Configuration](Email-Configuration.md)** - Password reset email setup
+- **[Security Features](Security Features)** - Authentication and authorization details
+- **[OAuth Integration](OAuth Integration)** - Google OAuth setup and configuration
+- **[Email Configuration](Email Configuration)** - Password reset email setup
 
 ### Deployment & Production
-- **[Deployment Guide](Deployment-Guide.md)** - Production deployment strategies
-- **[Monitoring and Logging](Monitoring-and-Logging.md)** - Application monitoring setup
-- **[Troubleshooting](Troubleshooting.md)** - Common issues and solutions
+- **[Deployment Guide](Deployment Guide)** - Production deployment strategies
+- **[Monitoring and Logging](Monitoring and Logging)** - Application monitoring setup
+- **[Troubleshooting](Troubleshooting)** - Common issues and solutions
 
 ### Contributing
 - **[Development Workflow](Development-Workflow.md)** - Git workflow and contribution guidelines
