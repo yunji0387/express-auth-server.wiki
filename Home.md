@@ -25,8 +25,8 @@ Welcome to the Express Authentication Server documentation! This comprehensive g
 - **[Troubleshooting](Troubleshooting)** - Common issues and solutions
 
 ### Contributing
-- **[Development Workflow](Development-Workflow.md)** - Git workflow and contribution guidelines
-- **[Code Style Guide](Code-Style-Guide.md)** - Coding standards and best practices
+- **[Development Workflow](Development-Workflow)** - Git workflow and contribution guidelines
+- **[Code Style Guide](Code-Style-Guide)** - Coding standards and best practices
 
 ---
 
