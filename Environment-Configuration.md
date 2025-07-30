@@ -176,4 +176,4 @@ GOOGLE_CLIENT_SECRET=your-google-client-secret
 
 ---
 
-**Next Steps**: [Docker Setup](Docker-Setup.md) | [API Documentation](API-Documentation.md)
+**Next Steps**: [Docker Setup](Docker-Setup) | [API Documentation](API-Documentation)
