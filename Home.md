@@ -5,23 +5,23 @@ Welcome to the Express Authentication Server documentation! This comprehensive g
 ## 🚀 Quick Navigation
 
 ### Getting Started
-- **[Installation Guide](Installation Guide)** - Step-by-step setup instructions
-- **[Environment Configuration](Environment Configuration)** - Required environment variables
-- **[Docker Setup](Docker Setup)** - Containerized deployment
+- **[Installation Guide](Installation-Guide)** - Step-by-step setup instructions
+- **[Environment Configuration](Environment-Configuration)** - Required environment variables
+- **[Docker Setup](Docker-Setup)** - Containerized deployment
 
 ### Development
-- **[API Documentation](API Documentation)** - Complete endpoint reference
-- **[Project Architecture](Project Architecture)** - Code structure and design patterns
-- **[Testing Guide](Testing Guide)** - Running and writing tests
+- **[API Documentation](API-Documentation)** - Complete endpoint reference
+- **[Project Architecture](Project-Architecture)** - Code structure and design patterns
+- **[Testing Guide](Testing-Guide)** - Running and writing tests
 
 ### Advanced Topics
-- **[Security Features](Security Features)** - Authentication and authorization details
-- **[OAuth Integration](OAuth Integration)** - Google OAuth setup and configuration
-- **[Email Configuration](Email Configuration)** - Password reset email setup
+- **[Security Features](Security-Features)** - Authentication and authorization details
+- **[OAuth Integration](OAuth-Integration)** - Google OAuth setup and configuration
+- **[Email Configuration](Email-Configuration)** - Password reset email setup
 
 ### Deployment & Production
-- **[Deployment Guide](Deployment Guide)** - Production deployment strategies
-- **[Monitoring and Logging](Monitoring and Logging)** - Application monitoring setup
+- **[Deployment Guide](Deployment-Guide)** - Production deployment strategies
+- **[Monitoring and Logging](Monitoring-and-Logging)** - Application monitoring setup
 - **[Troubleshooting](Troubleshooting)** - Common issues and solutions
 
 ### Contributing
